@@ -4,7 +4,7 @@ function Header(){
     return(
         <>
         <header className={style.hd}>
-                    <h4>MyApp</h4>
+                    <h3>MyApp</h3>
                     
                     <nav className={style.hd1}>Home  Pricing  Contact</nav>
 

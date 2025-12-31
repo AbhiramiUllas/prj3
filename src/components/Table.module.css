@@ -4,6 +4,10 @@ width: 700px;
 height: 200px;
 color: #000;
 background-color: rgb(246, 246, 246);
+font-weight: bold;
+font-size: larger;
+text-align: center;
+border-color: blue;
 }
 .td{
     background-color: aliceblue;
