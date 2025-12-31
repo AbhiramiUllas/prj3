@@ -1,0 +1,15 @@
+.tt{
+margin:auto;
+width: 700px;
+height: 200px;
+color: #000;
+background-color: rgb(246, 246, 246);
+}
+.td{
+    background-color: aliceblue;
+    padding: 40px;
+}
+.th
+{
+    text-align: center;
+}
